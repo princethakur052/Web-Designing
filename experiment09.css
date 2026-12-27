@@ -1,0 +1,52 @@
+body {
+    background-color: #f4f3f3;
+    margin: 20px;
+}
+h2 {
+    text-align: center;
+    color: black;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.card {
+    text-align: center;
+    padding: 16px;
+    box-shadow: 0 0 8px #cccccc;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e1e0e0;
+}
+.card img {
+    height: 120px;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    object-fit: contain;
+}
+.card h3 {
+    font-size: 18px;
+    color: black;
+}
+.card p {
+    font-size: 14px;
+    color: #656464;
+}
+.price {
+    font-weight: bold;
+    color: #047af8;
+}
+/* Tablet */
+@media screen and (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Mobile */
+@media screen and (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
